@@ -1,7 +1,7 @@
 # Print-Prime-Numbers-With-Notepad
 This **Batch program** contains algorithms for calculating Prime Numbers. So, I’ve made two batch files for calculations – but, the algorithm by which they are calculating **prime numbers** is slightly different. Due to this reason, one is calculating them **faster than other**.
 
-![Print Prime Numbers | By kvc ](https://i2.wp.com/www.thebateam.org/wp-content/uploads/2018/12/26-1.png?w=634&ssl=1)
+*[Archived image (Print Prime Numbers | By kvc ) formerly on retired thebateam.org - batch-man.com is the next generation of the TheBATeam project]*
 
 # HOW TO PRINT PRIME NUMBERS IN CMD? | BATCH
 
@@ -22,6 +22,6 @@ Because all other numbers can be factorized by these basic numbers, I’m not so
 
 Look at the Difference in the OUTPUT of PRIME NUMBERS UPTO 1000 – with both the Algorithms.
 
-![-Kvc](https://i0.wp.com/www.thebateam.org/wp-content/uploads/2020/02/Comparing-Slow-Fast-Algorithms-OUTPUT.png?w=492&ssl=1)
+*[Archived image (-Kvc) formerly on retired thebateam.org - batch-man.com is the next generation of the TheBATeam project]*
 
-[Read Full Article](https://www.thebateam.org/2020/01/print-prime-numbers-by-kvc/)
+[Read Full Article](https://batch-man.com) *(Note: thebateam.org is retired; batch-man.com is the next generation of the TheBATeam project and is actively managed)*
